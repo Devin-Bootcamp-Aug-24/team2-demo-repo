@@ -14,6 +14,10 @@ describe("event date parser", () => {
     expect(parseEventDate("Monday, May 17, 2027 – Wednesday, May 19, 2027", 2027)).toMatchObject({ startDate: "2027-05-17", endDate: "2027-05-19" });
   });
 
+  it("parses long weekday forms joined by \"to\"", () => {
+    expect(parseEventDate("WEST Conference and Exhibition San Diego Convention Center, San Diego, CA Tuesday, February 16, 2027 to Thursday, February 18, 2027 Acquisition Cyber", 2027)).toMatchObject({ startDate: "2027-02-16", endDate: "2027-02-18" });
+  });
+
   it("parses a date with the year on the next line", () => {
     expect(parseEventDate("APRIL 12–15\n2027", 2027)).toMatchObject({ startDate: "2027-04-12", endDate: "2027-04-15" });
   });

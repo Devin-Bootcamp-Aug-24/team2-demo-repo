@@ -89,7 +89,7 @@ async function fetchInBrowser(url: string): Promise<string> {
     return value.replace(/\s+/g, " ").trim();
   } finally {
     ws?.close();
-    if (targetId) await sendCdp(controller, "Target.closeTarget", { targetId });
+    if (targetId) await sendCdp(controller, "Target.closeTarget", { targetId }).catch(() => undefined);
     controller.close();
   }
 }
@@ -187,6 +187,17 @@ function entryToRecord(entry: SourceRegistryEntry, assignment: typeof eventAssig
   };
 }
 
+const anchorWindow = 300;
+
+export function parseSourceDate(text: string, entry: Pick<SourceRegistryEntry, "dateAnchor" | "editionYear">): ParsedEventDate | null {
+  if (!entry.dateAnchor) return parseEventDate(text, entry.editionYear);
+  for (let index = text.indexOf(entry.dateAnchor); index >= 0; index = text.indexOf(entry.dateAnchor, index + 1)) {
+    const parsed = parseEventDate(text.slice(index, index + anchorWindow), entry.editionYear);
+    if (parsed) return parsed;
+  }
+  return null;
+}
+
 export function refreshExitCode(failures: number): number {
   return failures ? 1 : 0;
 }
@@ -206,16 +217,13 @@ async function main() {
     const previousRecord = previous.get(entry.id);
     try {
       text = entry.fetchStrategy === "browser" ? await fetchInBrowser(entry.sourceUrl) : await fetchPlain(entry.sourceUrl);
-      const anchorIndex = entry.dateAnchor ? text.lastIndexOf(entry.dateAnchor) : -1;
-      const sourceText = anchorIndex >= 0 ? text.slice(anchorIndex) : text;
-      parsed = entry.parseDates === false ? null : parseEventDate(sourceText, entry.editionYear);
+      parsed = entry.parseDates === false ? null : parseSourceDate(text, entry);
       locationDrift = locationMayHaveChanged(text, entry.location);
       sourceStatus = parsed ? "confirmed" : hasUsableDates(previousRecord) ? "fetch-failed" : "not-announced";
       if (!parsed && hasUsableDates(previousRecord)) {
         error = "No target-year date could be parsed; retained the previous confirmed date";
         failures += 1;
       }
-      text = sourceText;
     } catch (caught) {
       sourceStatus = "fetch-failed";
       error = caught instanceof Error ? caught.message : String(caught);
