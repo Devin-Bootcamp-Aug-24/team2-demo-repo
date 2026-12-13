@@ -12,6 +12,7 @@ describe("event date parser", () => {
 
   it("parses long weekday forms", () => {
     expect(parseEventDate("Monday, May 17, 2027 – Wednesday, May 19, 2027", 2027)).toMatchObject({ startDate: "2027-05-17", endDate: "2027-05-19" });
+    expect(parseEventDate("Intelligence & National Security Summit Bethesda North Marriott Hotel & Conference Center, Bethesda, MD Wednesday, August 25, 2027 to Thursday, August 26, 2027", 2027)).toMatchObject({ startDate: "2027-08-25", endDate: "2027-08-26" });
   });
 
   it("parses a date with the year on the next line", () => {
@@ -28,6 +29,7 @@ describe("event date parser", () => {
 
   it("uses an edition label to resolve a yearless date", () => {
     expect(parseEventDate("The 2027 Summit is taking place at the Kansas City Convention Center, Kansas City, MO, May 5-7.", 2027)).toMatchObject({ startDate: "2027-05-05", endDate: "2027-05-07" });
+    expect(parseEventDate("The 2027 Summit is taking place at the Kansas City Convention Center, Kansas City, MO, May 5-7. Other event March 2-4, 2027. Summit May 5-7, 2027.", 2027)).toMatchObject({ startDate: "2027-05-05", endDate: "2027-05-07" });
   });
 
   it("parses a repeated month in a date range", () => {
