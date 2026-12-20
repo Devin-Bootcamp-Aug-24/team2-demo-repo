@@ -26,7 +26,7 @@ export const generatedEvents: GeneratedEventRecord[] = [
     "notes": "Internal Army engagement assignment; not published by AUSA.",
     "sourceUrl": "https://meetings.ausa.org/annual/2026/index.cfm",
     "sourceSnippet": "n is the AUSA Annual Meeting and Exposition? The AUSA Annual Meeting and Exposition will take place 12-14 October 2026 at the Walter E. Washington Convention Center (WEWCC). Walter E Washington Convention Center 801 Al",
-    "verifiedAt": "2026-08-25T14:45:28.357Z",
+    "verifiedAt": "2026-12-20T11:50:39.434Z",
     "sourceStatus": "confirmed"
   },
   {
@@ -53,8 +53,8 @@ export const generatedEvents: GeneratedEventRecord[] = [
     "status": "Tentative",
     "notes": "Internal GEOINT engagement assignment; not published by USGIF.",
     "sourceUrl": "https://usgif.org/geoint-symposium/2027-symposium/",
-    "sourceSnippet": "ress Releases Event Recaps Search GEOINT Symposium 2027 GEOINT Symposium 2027 GEOINT Symposium 2027 May 17 - 19, 2027 Gaylord Palms Resort & Convention Center, Kissimmee, FL May 17 - 19, 2027 Gaylord Palms Resort & Co",
-    "verifiedAt": "2026-08-25T14:45:28.357Z",
+    "sourceSnippet": "GEOINT Symposium 2027 | May 17–19, 2027 | Kissimmee, FL | USGIF Skip to main content USGIF.org ↗ Menu Menu Close Menu Close Menu Why Attend",
+    "verifiedAt": "2026-12-20T11:50:39.434Z",
     "sourceStatus": "confirmed"
   },
   {
@@ -65,9 +65,9 @@ export const generatedEvents: GeneratedEventRecord[] = [
     "location": {
       "city": "McLean",
       "state": "VA",
-      "venue": "The Ritz Carlton"
+      "venue": "The Ritz-Carlton, Tysons Corner"
     },
-    "locationSourceText": "The Ritz Carlton / 1700 Tysons Blvd, McLean, VA",
+    "locationSourceText": "Ritz-Carlton, Tysons Corner",
     "locationDrift": false,
     "organizingAssociation": "USGIF",
     "sponsoringCustomer": "NGA",
@@ -79,9 +79,9 @@ export const generatedEvents: GeneratedEventRecord[] = [
     ],
     "status": "Confirmed",
     "notes": "Internal community engagement assignment; not published by USGIF.",
-    "sourceUrl": "https://usgif.org/event/geogala-2026/",
-    "sourceSnippet": "m Anthology Support Scholarships and Education News Press Releases Event Recaps Search GEOGala 2026 Thursday, December 3, 2026 5:00 pm - 10:00 pm ET The Ritz Carlton 1700 Tysons Blvd, McLean, VA Homepage Join us for the GEOINT",
-    "verifiedAt": "2026-08-25T14:45:28.357Z",
+    "sourceUrl": "https://usgif.org/geogala",
+    "sourceSnippet": "GEOGala GEOGala 2026 Join us for GEOGala, the GEOINT community’s premier black-tie celebration, on Thursday, December 3, 2026 at the Ritz-Carlton, Tysons Corner in Virginia. Together, we will honor this year’s recipient of th",
+    "verifiedAt": "2026-12-20T11:50:39.434Z",
     "sourceStatus": "confirmed"
   },
   {
@@ -109,19 +109,18 @@ export const generatedEvents: GeneratedEventRecord[] = [
     "sourceUrl": "https://www.dia.mil/",
     "sourceSnippet": null,
     "verifiedAt": null,
-    "sourceStatus": "fetch-failed",
-    "refreshError": "fetch failed"
+    "sourceStatus": "not-announced"
   },
   {
     "id": "technet-indo-pacific",
     "name": "TechNet Indo-Pacific",
-    "startDate": null,
-    "endDate": null,
+    "startDate": "2027-10-25",
+    "endDate": "2027-10-28",
     "location": {
-      "city": "",
-      "state": ""
+      "city": "Honolulu",
+      "state": "HI"
     },
-    "locationSourceText": null,
+    "locationSourceText": "Honolulu, HI",
     "locationDrift": false,
     "organizingAssociation": "AFCEA",
     "sponsoringCustomer": "U.S. Army Pacific",
@@ -133,21 +132,22 @@ export const generatedEvents: GeneratedEventRecord[] = [
     ],
     "status": "Confirmed",
     "notes": "Internal regional engagement assignment; not published by AFCEA.",
-    "sourceUrl": "https://events.afcea.org/TIP26/Public/Enter.aspx",
-    "sourceSnippet": null,
-    "verifiedAt": null,
-    "sourceStatus": "not-announced"
+    "sourceUrl": "https://events.afcea.org/TIP27/Public/Enter.aspx",
+    "sourceSnippet": "bitor Login Advertising/Marketing Specials Membership Donate Contact Us TechNet Indo-Pacific 2027 | October 25-28, 2027 TechNet Indo-Pacific is the largest strategic event of its kind in the Indo-Pacific Rim. U.S. Pacif",
+    "verifiedAt": "2026-12-20T11:50:39.434Z",
+    "sourceStatus": "confirmed"
   },
   {
     "id": "west",
     "name": "WEST",
-    "startDate": null,
-    "endDate": null,
+    "startDate": "2027-02-16",
+    "endDate": "2027-02-18",
     "location": {
-      "city": "",
-      "state": ""
+      "city": "San Diego",
+      "state": "CA",
+      "venue": "San Diego Convention Center"
     },
-    "locationSourceText": null,
+    "locationSourceText": "San Diego",
     "locationDrift": false,
     "organizingAssociation": "AFCEA / USNI",
     "sponsoringCustomer": "U.S. Navy",
@@ -160,21 +160,22 @@ export const generatedEvents: GeneratedEventRecord[] = [
     ],
     "status": "Confirmed",
     "notes": "Internal maritime engagement assignment; not published by AFCEA or USNI.",
-    "sourceUrl": "https://www.afcea.org/events",
-    "sourceSnippet": null,
-    "verifiedAt": null,
-    "sourceStatus": "not-announced"
+    "sourceUrl": "https://www.westconference.org/West27/Public/Enter.aspx",
+    "sourceSnippet": "tion Contact Us Login as: Exhibitor Attendee --> Login Exhibitor Attendee --> WEST 2027 WEST 2027 | February 16-18, 2027 Sustaining Maritime Dominance: Warfighting Readiness for the Future Fight --> Sea Service leaders t",
+    "verifiedAt": "2026-12-20T11:50:39.434Z",
+    "sourceStatus": "confirmed"
   },
   {
     "id": "technet-cyber",
     "name": "TechNet Cyber",
-    "startDate": null,
-    "endDate": null,
+    "startDate": "2027-05-11",
+    "endDate": "2027-05-13",
     "location": {
-      "city": "",
-      "state": ""
+      "city": "Baltimore",
+      "state": "MD",
+      "venue": "Baltimore Convention Center"
     },
-    "locationSourceText": null,
+    "locationSourceText": "Baltimore",
     "locationDrift": false,
     "organizingAssociation": "AFCEA",
     "sponsoringCustomer": "U.S. Army",
@@ -187,10 +188,10 @@ export const generatedEvents: GeneratedEventRecord[] = [
     ],
     "status": "Confirmed",
     "notes": "Internal cyber engagement assignment; not published by AFCEA.",
-    "sourceUrl": "https://www.afcea.org/events",
-    "sourceSnippet": null,
-    "verifiedAt": null,
-    "sourceStatus": "not-announced"
+    "sourceUrl": "https://events.afcea.org/AFCEACyber27/Public/Enter.aspx",
+    "sourceSnippet": "AFCEA Membership Donate Contact Us Data to Dominance at Speed, Scope and Scale TechNet Cyber 2027 | May 11-13, 2027 Adversaries have taken to cyberspace to conduct continuous confrontations. Protecting cyber assets",
+    "verifiedAt": "2026-12-20T11:50:39.434Z",
+    "sourceStatus": "confirmed"
   },
   {
     "id": "army-signal",
@@ -274,13 +275,14 @@ export const generatedEvents: GeneratedEventRecord[] = [
   {
     "id": "rocky-mountain-cyberspace",
     "name": "Rocky Mountain Cyberspace Symposium",
-    "startDate": null,
-    "endDate": null,
+    "startDate": "2027-02-08",
+    "endDate": "2027-02-11",
     "location": {
-      "city": "",
-      "state": ""
+      "city": "Colorado Springs",
+      "state": "CO",
+      "venue": "The Broadmoor Hotel"
     },
-    "locationSourceText": null,
+    "locationSourceText": "The Broadmoor Hotel, Colorado Springs, CO",
     "locationDrift": false,
     "organizingAssociation": "AFCEA",
     "sponsoringCustomer": "U.S. Space Force",
@@ -293,21 +295,22 @@ export const generatedEvents: GeneratedEventRecord[] = [
     ],
     "status": "Tentative",
     "notes": "Internal cyber and space assignment; not published by AFCEA.",
-    "sourceUrl": "https://www.afcea.org/events",
-    "sourceSnippet": null,
-    "verifiedAt": null,
-    "sourceStatus": "not-announced"
+    "sourceUrl": "https://rmcs27.myexpoonline.com/home",
+    "sourceSnippet": "ource Center Floor Plan Membership Donate Contact Us Login Rocky Mountain Cyberspace Symposium 2027 February 8-11, 2027 | The Broadmoor Hotel, Colorado Springs, CO Cyber at Mission Speed Connect. Decide. Deliver. RMCS27",
+    "verifiedAt": "2026-12-20T11:50:39.434Z",
+    "sourceStatus": "confirmed"
   },
   {
     "id": "intelligence-national-security",
     "name": "AFCEA/INSA Intelligence and National Security Summit",
-    "startDate": null,
-    "endDate": null,
+    "startDate": "2027-08-25",
+    "endDate": "2027-08-26",
     "location": {
-      "city": "",
-      "state": ""
+      "city": "Bethesda",
+      "state": "MD",
+      "venue": "Bethesda North Marriott Hotel & Conference Center"
     },
-    "locationSourceText": null,
+    "locationSourceText": "Bethesda North Marriott Hotel & Conference Center Bethesda, MD",
     "locationDrift": false,
     "organizingAssociation": "INSA",
     "sponsoringCustomer": "DIA",
@@ -320,10 +323,10 @@ export const generatedEvents: GeneratedEventRecord[] = [
     ],
     "status": "Tentative",
     "notes": "Internal intelligence-community assignment; not published by INSA or AFCEA.",
-    "sourceUrl": "https://intelsummit.org/",
-    "sourceSnippet": null,
-    "verifiedAt": null,
-    "sourceStatus": "not-announced"
+    "sourceUrl": "https://www.afcea.org/calendar/eventdet.jsp?event_id=82811",
+    "sourceSnippet": "ubmit Breadcrumb Home Event Details Event Name: Intelligence & National Security Summit Event Date: 08/25/2027 - 08/26/2027 Event Time: 8:00 a.m. - 5:00 p.m. Event Organizer: AFCEA Description: TBD Event Category: Conferenc",
+    "verifiedAt": "2026-12-20T11:50:39.434Z",
+    "sourceStatus": "confirmed"
   },
   {
     "id": "afa-warfare",
@@ -350,7 +353,8 @@ export const generatedEvents: GeneratedEventRecord[] = [
     "sourceUrl": "https://www.afa.org/afa-warfare-symposium/",
     "sourceSnippet": "at AFA Branding Guide & Logos Give to AFA Warfare Symposium The Next Warfare Symposium Is Happening March 1-3, 2027 Aurora, Colo. The Warfare Symposium is a premier professional development event for the U.S. Air Fo",
     "verifiedAt": "2026-08-25T14:45:28.357Z",
-    "sourceStatus": "confirmed"
+    "sourceStatus": "fetch-failed",
+    "refreshError": "fetch failed"
   },
   {
     "id": "afa-air-space-cyber",
@@ -378,7 +382,8 @@ export const generatedEvents: GeneratedEventRecord[] = [
     "sourceUrl": "https://www.afa.org/events/",
     "sourceSnippet": "2027 Air, Space & Cyber Conference September 20 to 22, 2027 Virtual and In-Person Event Warfare Symposium 2028 Warfare Symposium February 28 to March 1, 2028 V",
     "verifiedAt": "2026-08-25T14:45:28.357Z",
-    "sourceStatus": "confirmed"
+    "sourceStatus": "fetch-failed",
+    "refreshError": "fetch failed"
   },
   {
     "id": "sea-air-space",
@@ -390,7 +395,7 @@ export const generatedEvents: GeneratedEventRecord[] = [
       "state": "MD",
       "venue": "Gaylord National Resort & Convention Center"
     },
-    "locationSourceText": "Gaylord National Resort & Convention Center National Harbor, Maryland",
+    "locationSourceText": "National Harbor, Maryland",
     "locationDrift": false,
     "organizingAssociation": "Navy League",
     "sponsoringCustomer": "U.S. Navy",
@@ -404,8 +409,8 @@ export const generatedEvents: GeneratedEventRecord[] = [
     "status": "Confirmed",
     "notes": "Internal maritime engagement assignment; not published by the Navy League.",
     "sourceUrl": "https://seaairspace.org/",
-    "sourceSnippet": "publications sponsored, licensed by, or affiliated with other Sea-Air-Space sponsors or exhibitors. April 4-7, 2027 Sea-Air-Space 2027 Gaylord National Resort & Convention Center National Harbor, Maryland #SAS2027 C",
-    "verifiedAt": "2026-08-25T14:45:28.357Z",
+    "sourceSnippet": "artners showcase what they’re developing to meet those needs. Join us in National Harbor, Maryland, April 4-7, 2027, to connect with government officials, industry leaders and naval delegations from around the world",
+    "verifiedAt": "2026-12-20T11:50:39.434Z",
     "sourceStatus": "confirmed"
   },
   {
@@ -431,8 +436,8 @@ export const generatedEvents: GeneratedEventRecord[] = [
     "status": "Tentative",
     "notes": "Internal Army aviation assignment; not published by AAAA.",
     "sourceUrl": "https://www.quad-a.org/",
-    "sourceSnippet": "be heard in front of senior leaders and government officials. 2027 Army Aviation Warfighting Summit May 5-7, 2027 | Kansas City, MO Save the Dates! Join us in our new venue - Kansas City Convention Center in Kansa",
-    "verifiedAt": "2026-08-25T14:45:28.357Z",
+    "sourceSnippet": "2027 Army Aviation Warfighting Summit May 5-7, 2027 | Kansas City, MO Save the Dates! Join us in our new venue - Kansas City Convention Center in Kansa",
+    "verifiedAt": "2026-12-20T11:50:39.434Z",
     "sourceStatus": "confirmed"
   },
   {
@@ -458,8 +463,8 @@ export const generatedEvents: GeneratedEventRecord[] = [
     "status": "Confirmed",
     "notes": "Internal special operations assignment; not published by USSOCOM or GSOF.",
     "sourceUrl": "https://sofweek.org/",
-    "sourceSnippet": "shaping the future of Special Operations. The collaboration extends far beyond Tampa. We’ll see you May 3–6, 2027! Out Now 2026 SOF Week Report Read Here Stay connected FUTURE PARTICIPATION 2027 Sales and Sponsors",
-    "verifiedAt": "2026-08-25T14:45:28.357Z",
+    "sourceSnippet": "SOF) Week is THE annual convention for the entire SOF Community. SOF Week 2027 will take place from 3-6 May 2027. Exhibitions: 4-6 May. SOF Week is Co-Hosted By 2026 GSOF • Website by Bricks & Clicks Marketing Si",
+    "verifiedAt": "2026-12-20T11:50:39.434Z",
     "sourceStatus": "confirmed"
   },
   {
@@ -486,7 +491,8 @@ export const generatedEvents: GeneratedEventRecord[] = [
     "sourceUrl": "https://marinemilitaryexpos.com/",
     "sourceSnippet": "mation Travel Information Search for: POPULAR SEARCHES Modern Day Marine Marine West Marine South Q April 13 – April 15, 2027 Washington, DC ATTEND EXHIBIT Save the Date for MDM 2027 Thank you for Attending Modern Day Marine",
     "verifiedAt": "2026-08-25T14:45:28.357Z",
-    "sourceStatus": "confirmed"
+    "sourceStatus": "fetch-failed",
+    "refreshError": "HTTP 403"
   },
   {
     "id": "sofic",
@@ -517,7 +523,7 @@ export const generatedEvents: GeneratedEventRecord[] = [
   },
   {
     "id": "space-symposium",
-    "name": "41st Space Symposium",
+    "name": "42nd Space Symposium",
     "startDate": "2027-04-12",
     "endDate": "2027-04-15",
     "location": {
@@ -539,10 +545,9 @@ export const generatedEvents: GeneratedEventRecord[] = [
     "status": "Confirmed",
     "notes": "Internal space engagement assignment; not published by Space Foundation.",
     "sourceUrl": "https://www.spacesymposium.org/",
-    "sourceSnippet": ": Space Foundation Space Symposium Discover Space Space Workforce for Tomorrow Donate SAVE THE DATE APRIL 12–15 2027 The Broadmoor, Colorado Springs, CO USA 231 Days 01 Hour 20 Minutes 59 Seconds Sign Up for Symposiu",
-    "verifiedAt": "2026-08-24T22:38:47.148Z",
-    "sourceStatus": "fetch-failed",
-    "refreshError": "fetch failed"
+    "sourceSnippet": "tion for the 42nd Space Symposium is now open. REGISTER FOR SPACE SYMPOSIUM SPACE SYMPOSIUM LODGING APRIL 12–15, 2027 The Broadmoor, Colorado Springs, CO USA 113 Days 12 Hours 08 Minutes 56 Seconds DOWNLOAD THE APP SP",
+    "verifiedAt": "2026-12-20T11:50:39.434Z",
+    "sourceStatus": "confirmed"
   },
   {
     "id": "ndia-expeditionary-warfare",
@@ -570,6 +575,6 @@ export const generatedEvents: GeneratedEventRecord[] = [
     "sourceSnippet": null,
     "verifiedAt": null,
     "sourceStatus": "fetch-failed",
-    "refreshError": "fetch failed"
+    "refreshError": "CDP timeout for Target.closeTarget"
   }
 ];

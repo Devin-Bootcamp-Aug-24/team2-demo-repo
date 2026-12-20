@@ -55,6 +55,18 @@ export function parseEventDate(text: string, targetYear: number): ParsedEventDat
     });
   }
 
+  const numericRangePattern = /\b(\d{1,2})\/(\d{1,2})\/(\d{4})\s*[-–]\s*(\d{1,2})\/(\d{1,2})\/(\d{4})\b/g;
+  for (const match of Array.from(text.matchAll(numericRangePattern))) {
+    if (Number(match[3]) !== targetYear || Number(match[6]) !== targetYear) continue;
+    const index = match.index ?? 0;
+    candidates.push({
+      startDate: dateKey(targetYear, Number(match[1]), Number(match[2])),
+      endDate: dateKey(targetYear, Number(match[4]), Number(match[5])),
+      snippet: snippetFor(text, index, match[0].length),
+      index
+    });
+  }
+
   const patterns = [
     new RegExp(`(${monthPattern})\\s+(\\d{1,2})\\s*[-–]\\s*(?:(?:${monthPattern})\\s+)?(\\d{1,2}),\\s*(\\d{4})`, "gi"),
     new RegExp(`(${monthPattern})\\s+(\\d{1,2})\\s+to\\s+(\\d{1,2}),\\s*(\\d{4})`, "gi"),
