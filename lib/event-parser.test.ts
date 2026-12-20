@@ -34,6 +34,10 @@ describe("event date parser", () => {
     expect(parseEventDate("April 13 – April 15, 2027 Washington, DC", 2027)).toMatchObject({ startDate: "2027-04-13", endDate: "2027-04-15" });
   });
 
+  it("parses a numeric MM/DD/YYYY range", () => {
+    expect(parseEventDate("Event Name: Intelligence & National Security Summit Event Date: 08/25/2027 - 08/26/2027 Event Time: 8:00 a.m. - 5:00 p.m.", 2027)).toMatchObject({ startDate: "2027-08-25", endDate: "2027-08-26" });
+  });
+
   it("does not turn an old edition into a target-year date", () => {
     expect(parseEventDate("TechNet Indo-Pacific 2026 | October 26-29, 2026", 2027)).toBeNull();
   });
