@@ -14,6 +14,10 @@ describe("event date parser", () => {
     expect(parseEventDate("Monday, May 17, 2027 – Wednesday, May 19, 2027", 2027)).toMatchObject({ startDate: "2027-05-17", endDate: "2027-05-19" });
   });
 
+  it("parses long weekday forms separated by 'to'", () => {
+    expect(parseEventDate("Rocky Mountain Cyberspace Symposium 2027 (RMCS27) The Broadmoor Hotel, Colorado Springs, CO Monday, February 8, 2027 to Thursday, February 11, 2027", 2027)).toMatchObject({ startDate: "2027-02-08", endDate: "2027-02-11" });
+  });
+
   it("parses a date with the year on the next line", () => {
     expect(parseEventDate("APRIL 12–15\n2027", 2027)).toMatchObject({ startDate: "2027-04-12", endDate: "2027-04-15" });
   });
@@ -28,6 +32,11 @@ describe("event date parser", () => {
 
   it("uses an edition label to resolve a yearless date", () => {
     expect(parseEventDate("The 2027 Summit is taking place at the Kansas City Convention Center, Kansas City, MO, May 5-7.", 2027)).toMatchObject({ startDate: "2027-05-05", endDate: "2027-05-07" });
+  });
+
+  it("prefers an earlier anchored yearless date over a later unrelated event date", () => {
+    const text = "2027 AAAA Summit The 2027 Summit is taking place at the Kansas City Convention Center, Kansas City, MO, May 5-7. Don't miss the annual gathering! 2027 Drone Competition March 2-4, 2027 and 2027 Summit May 5-7, 2027";
+    expect(parseEventDate(text, 2027)).toMatchObject({ startDate: "2027-05-05", endDate: "2027-05-07" });
   });
 
   it("parses a repeated month in a date range", () => {
